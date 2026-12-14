@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0f0f">
+  <title>Rabbit Tweaks</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-button" id="menuButton" aria-label="Toggle navigation">☰</button>
+      <a class="brand" href="#"><img class="brand-logo" src="favicon.png" alt="" onerror="this.hidden=true"><span>Rabbit Tweaks</span></a>
+    </div>
+    <div class="topbar-center">
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search packs" aria-label="Search packs"></label>
+    </div>
+    <div class="topbar-right"><label class="version-control"><select id="versionSelect" aria-label="Minecraft Java version"></select></label></div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="left-nav" id="leftNav">
+      <button class="nav-item active" data-filter="all"><span>▦</span> All Packs</button>
+      <button class="nav-item" data-filter="selected"><span>✓</span> Selected</button>
+      <div class="nav-divider"></div>
+    </aside>
+
+    <main class="content">
+      <div class="content-heading">
+        <div><h1>Rabbit Tweaks</h1></div>
+      </div>
+
+      <section class="library-toolbar">
+        <div class="tabs">
+          <button class="tab active" data-filter="all">All Packs</button>
+          <button class="tab" data-filter="selected">Selected</button>
+        </div>
+        <span class="library-count" id="libraryCount">Loading packs…</span>
+      </section>
+
+      <section class="pack-grid" id="packGrid">
+        <div class="empty-library"><div class="empty-icon">▦</div><strong>Loading Rabbit Tweaks…</strong></div>
+      </section>
+    </main>
+
+    <aside class="selection-panel" id="selectionPanel">
+      <div class="selection-header"><div><h2>Selected</h2><span id="selectedCountLabel">0 packs</span></div><button id="clearSelection" class="clear-button">Clear</button></div>
+      <div class="selected-list" id="selectedList"><div class="selected-empty">Your selected packs will appear here.</div></div>
+      <div class="selection-footer">
+        <div class="conflict-block">
+          <label for="conflictMode">File conflicts</label>
+          <select id="conflictMode"><option value="later">Last selected pack wins</option><option value="first">First selected pack wins</option></select>
+        </div>
+        <label class="name-label" for="packName">Combined pack name</label>
+        <input id="packName" class="name-input" value="Rabbit Tweaks" maxlength="80">
+        <button id="buildButton" class="build-button" type="button" disabled>Build datapack <span>→</span></button>
+        <p id="status" class="status" aria-live="polite">Loading pack library…</p>
+      </div>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

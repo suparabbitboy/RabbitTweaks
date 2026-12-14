@@ -1,0 +1,22 @@
+[
+  {
+    "id": "all_leaves_drop_apples",
+    "name": "All Leaves Drop Apples",
+    "description": "Apples can drop from every type of leaf block.",
+    "category": "Gameplay",
+    "file": "all_leaves_drop_apples.zip",
+    "minVersion": "1.21.11",
+    "maxVersion": "26.4",
+    "compatibility": "Java Edition"
+  },
+  {
+    "id": "andesite_is_stone",
+    "name": "Andesite Is Stone",
+    "description": "Makes andesite work in most cobblestone recipes, like stone tools.",
+    "category": "Gameplay",
+    "file": "andesite_is_stone.zip",
+    "minVersion": "1.21.11",
+    "maxVersion": "26.4",
+    "compatibility": "Java Edition"
+  }
+]
